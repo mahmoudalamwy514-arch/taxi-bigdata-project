@@ -1,2 +1,2 @@
-streamlit
-pyspark
+pyspark==4.1.1
+streamlit>=1.30,<2.0
